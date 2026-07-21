@@ -1,0 +1,101 @@
+SaleID,Product,Region,SalesAmount,SaleDate,Channel
+S001,Desktop,Pune,58024.0,2025-01-01,Online
+S002,Printer,Mumbai,19066.0,2025-01-02,Online
+S003,SSD,Pune,9412.0,2025-01-03,Online
+S004,Laptop,Pune,69328.0,2025-01-04,Online
+S005,SSD,Hyderabad,2934.0,2025-01-05,Online
+S006,,Bengaluru,6111.0,2025-01-06,Offline
+S007,USB Drive,Delhi,2057.0,2025-01-07,Online
+S008,Monitor,Chennai,15924.0,2025-01-08,Offline
+S009,Keyboard,Mumbai,940.0,2025-01-09,Offline
+S010,Desktop,Pune,64898.0,2025-01-10,Online
+S011,Mouse,Delhi,,2025-01-11,Offline
+S012,Laptop,Chennai,85108.0,2025-01-12,Online
+S013,Webcam,Pune,5722.0,2025-01-13,Offline
+S014,USB Drive,Delhi,1582.0,2025-01-14,Online
+S015,Desktop,Pune,54935.0,2025-01-15,Offline
+S016,Desktop,Mumbai,46619.0,2025-01-16,Offline
+S017,Keyboard,Bengaluru,1801.0,2025-01-17,Offline
+S018,Monitor,Delhi,14820.0,2025-01-18,Online
+S019,Keyboard,Chennai,2418.0,2025-01-19,Online
+S020,USB Drive,Chennai,750.0,2025-01-20,Online
+S021,,Bengaluru,15216.0,2025-01-21,Offline
+S022,SSD,Mumbai,7813.0,2025-01-22,Online
+S023,Printer,Pune,20189.0,2025-01-23,Offline
+S024,Webcam,Delhi,1742.0,2025-01-24,Online
+S025,USB Drive,Chennai,1044.0,2025-01-25,Online
+S026,Headphones,Bengaluru,6266.0,2025-01-26,Offline
+S027,Monitor,Delhi,11287.0,2025-01-27,Online
+S028,SSD,Hyderabad,6804.0,2025-01-28,Offline
+S029,USB Drive,Bengaluru,1141.0,2025-01-29,Online
+S030,Monitor,Hyderabad,17085.0,2025-01-30,Online
+S031,Laptop,,65016.0,2025-01-31,Online
+S032,Webcam,Hyderabad,1720.0,2025-02-01,Offline
+S033,Webcam,Hyderabad,5034.0,2025-02-02,Offline
+S034,SSD,Pune,4376.0,2025-02-03,Offline
+S035,Mouse,Pune,901.0,2025-02-04,Offline
+S036,Monitor,Bengaluru,9053.0,2025-02-05,Offline
+S037,SSD,Mumbai,10817.0,2025-02-06,Online
+S038,Keyboard,Chennai,1539.0,2025-02-07,Online
+S039,Monitor,Delhi,21492.0,2025-02-08,Online
+S040,SSD,Hyderabad,2509.0,2025-02-09,Offline
+S041,Headphones,Pune,1916.0,2025-02-10,Offline
+S042,Keyboard,Mumbai,618.0,2025-02-11,Online
+S043,USB Drive,Pune,575.0,2025-02-12,Offline
+S044,Desktop,Hyderabad,48241.0,2025-02-13,Online
+S045,Headphones,Hyderabad,2352.0,2025-02-14,Offline
+S046,SSD,Hyderabad,9432.0,2025-02-15,Online
+S047,SSD,Chennai,5795.0,2025-02-16,Offline
+S048,,Chennai,4259.0,2025-02-17,Offline
+S049,SSD,Bengaluru,4482.0,2025-02-18,Online
+S050,Printer,Pune,12539.0,2025-02-19,Online
+S051,USB Drive,Hyderabad,871.0,2025-02-20,Online
+S052,Laptop,Pune,58858.0,2025-02-21,Online
+S053,Desktop,Pune,61654.0,2025-02-22,Online
+S054,SSD,Mumbai,7062.0,2025-02-23,Offline
+S055,Printer,Hyderabad,9167.0,2025-02-24,Offline
+S056,Printer,Bengaluru,,2025-02-25,Offline
+S057,Printer,Pune,8588.0,2025-02-26,Offline
+S058,Mouse,Bengaluru,1141.0,2025-02-27,Offline
+S059,Laptop,Chennai,61449.0,2025-02-28,Online
+S060,Webcam,Chennai,3979.0,2025-03-01,Online
+S061,Printer,Mumbai,10116.0,2025-03-02,Offline
+S062,Monitor,Bengaluru,12006.0,2025-03-03,Offline
+S063,Headphones,Mumbai,1617.0,2025-03-04,Offline
+S064,SSD,Pune,3328.0,2025-03-05,Online
+S065,Desktop,Mumbai,50899.0,2025-03-06,Offline
+S066,Headphones,Bengaluru,2751.0,2025-03-07,Offline
+S067,Laptop,Mumbai,79836.0,2025-03-08,Online
+S068,Webcam,Delhi,4927.0,2025-03-09,Offline
+S069,Webcam,Chennai,5752.0,2025-03-10,Offline
+S070,Monitor,Mumbai,13861.0,2025-03-11,Online
+S071,Laptop,Hyderabad,90533.0,2025-03-12,Online
+S072,Mouse,Pune,402.0,2025-03-13,Offline
+S073,SSD,Hyderabad,5079.0,2025-03-14,Online
+S074,SSD,Pune,5544.0,2025-03-15,Online
+S075,USB Drive,Pune,1782.0,2025-03-16,Online
+S076,Webcam,,5866.0,2025-03-17,Online
+S077,USB Drive,Hyderabad,481.0,2025-03-18,Online
+S078,Webcam,Chennai,5981.0,2025-03-19,Offline
+S079,Keyboard,Mumbai,1871.0,2025-03-20,Offline
+S080,Printer,Delhi,13484.0,2025-03-21,Online
+S081,Keyboard,Bengaluru,1147.0,2025-03-22,Online
+S082,Laptop,Bengaluru,91896.0,2025-03-23,Online
+S083,Desktop,Hyderabad,53969.0,2025-03-24,Offline
+S084,Monitor,Delhi,23432.0,2025-03-25,Online
+S085,Printer,Delhi,11669.0,2025-03-26,Online
+S086,Headphones,Hyderabad,6763.0,2025-03-27,Offline
+S087,USB Drive,Chennai,1483.0,2025-03-28,Online
+S088,SSD,Delhi,4197.0,2025-03-29,Online
+S089,,Pune,2322.0,2025-03-30,Online
+S090,SSD,Mumbai,6962.0,2025-03-31,Offline
+S091,USB Drive,Mumbai,1869.0,2025-04-01,Offline
+S092,Printer,Chennai,17391.0,2025-04-02,Offline
+S093,SSD,Bengaluru,6614.0,2025-04-03,Online
+S094,Desktop,Chennai,67759.0,2025-04-04,Offline
+S095,Laptop,Pune,76859.0,2025-04-05,Online
+S096,Keyboard,Mumbai,2018.0,2025-04-06,Offline
+S097,SSD,Chennai,9507.0,2025-04-07,Online
+S010,Desktop,Pune,64898.0,2025-01-10,Online
+S035,Mouse,Pune,901.0,2025-02-04,Offline
+S071,Laptop,Hyderabad,90533.0,2025-03-12,Online

@@ -1,0 +1,7 @@
+EmpID,Name,Department,Salary
+101,Amit,IT,65000
+102,Priya,HR,52000
+103,,IT,70000
+104,Rahul,Sales,-15000
+105,Neha,IT,85000
+106,Vikram,HR,48000

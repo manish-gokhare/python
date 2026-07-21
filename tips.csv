@@ -1,0 +1,11 @@
+total_bill,tip,sex,smoker,day,time,size
+2000.99,50,Female,No,Sun,Dinner,2
+1500.34,50,Male,No,Mon,Dinner,3
+2500.01,300,Male,No,Tue,Dinner,3
+999.68,50,Male,No,Mon,Dinner,2
+2455.59,100,Female,No,Sun,Dinner,4
+4525.29,50,Male,No,Sun,Dinner,4
+568.77,200,Male,No,Wed,Dinner,2
+2666.88,312,Male,Yes,Sat,Dinner,4
+3000.04,200,Male,Yes,Wed,Dinner,2
+3200.78,50,Female,No,Sun,Dinner,2

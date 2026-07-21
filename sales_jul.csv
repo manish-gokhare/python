@@ -1,0 +1,11 @@
+SaleID,Product,Region,SalesAmount
+S001,Laptop,North,55000
+S002,Mouse,West,800
+S003,Keyboard,East,1200
+S004,Monitor,South,14000
+S005,Printer,North,9500
+S006,Laptop,West,62000
+S007,Mouse,East,750
+S008,Keyboard,North,1500
+S009,Monitor,West,18000
+S010,Printer,South,8700
